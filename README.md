@@ -1,5 +1,5 @@
 <p align="center"><sub>AUDIO DISTORTING SYSTEM · AGENT FILE 01</sub></p>
-<h1 align="center">໒꒰ ✙ ꒱১ kris <sup>ou</sup> isa</h1>
+<h1 align="center">໒꒰ ✙ ꒱১ Mabel <sup>ou</sup> Bel</h1>
 <p align="center">she/her　།†　9teen<br>med student ⊹ coder ⊹ ☕</p>
 <p align="center">
   <a href="https://kusurium.github.io/"><strong>Enter the terminal ↗</strong></a> ·
@@ -9,7 +9,7 @@
 
 ## 01 / About me
 
-Hi, I’m **Kris**! **Isa** works too. I’m a medical student who codes, draws, and drinks coffee. Anatomy is the current boss fight; away from the textbook, I’m building a little corner of the web that feels like opening a game menu.
+Hi, I’m **Mabel**! **Bel** works too. I’m a medical student who codes, draws, and drinks coffee. Anatomy is the current boss fight; away from the textbook, I’m building a little corner of the web that feels like opening a game menu.
 
 | On my desk | What that looks like |
 | :-- | :-- |
