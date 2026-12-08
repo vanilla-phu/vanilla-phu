@@ -1,45 +1,105 @@
-<p align="center"><sub>AUDIO DISTORTING SYSTEM · AGENT FILE 01</sub></p>
-<h1 align="center">໒꒰ ✙ ꒱১ Vanilla</h1>
-<p align="center">she/her　།†　9teen<br>med student ⊹ coder ⊹ ☕</p>
+<a href="https://vanilla-phu.github.io/"><img src="assets/banner.gif" width="100%" alt="vanilla@abyss: a deep-sea terminal with the name Vanilla, a dithered 3D moon, Neptune, a star and a fish orbiting it"></a>
+
 <p align="center">
-  <a href="https://vanilla-phu.github.io/"><strong>Visit Vanilla’s café ↗</strong></a> ·
-  <a href="https://vanilla-phu.github.io/#stickers">Sketchbook</a> ·
-  <a href="https://github.com/vanilla-phu?tab=repositories">Repositories</a>
+  <a href="https://vanilla-phu.github.io/"><img src="https://img.shields.io/badge/❯_ssh-vanilla@abyss-1d62d8?style=flat-square&labelColor=030a1f" alt="ssh vanilla@abyss"></a>
+  <a href="https://github.com/vanilla-phu/vanilla-phu.github.io"><img src="https://img.shields.io/badge/src-vanilla--phu.github.io-0b2a6e?style=flat-square&labelColor=030a1f" alt="source"></a>
+  <img src="https://img.shields.io/badge/status-taken_♡-5cb6ff?style=flat-square&labelColor=030a1f" alt="status: taken">
+  <img src="https://img.shields.io/badge/fuel-caffeine-b9d0f5?style=flat-square&labelColor=030a1f" alt="fuel: caffeine">
 </p>
 
-## 01 / About me
+```console
+vanilla@abyss ~ ❯ whoami
+vanilla · she/her · 19 · medicine student · coder · designer
+vanilla@abyss ~ ❯ cat ~/.plan
+become a famous coder… or a famous doctor (whichever wins first)
+```
 
-Hi, I’m **Vanilla**! I’m a medical student who codes, draws, and drinks coffee. Anatomy is the current boss fight; away from the textbook, I’m building a little corner of the web that feels like opening a game menu.
+<img src="assets/divider.gif" width="100%" alt="">
 
-| On my desk | What that looks like |
-| :-- | :-- |
-| 📖 **Medicine** | Anatomy chapters, checklists, and one chapter at a time. |
-| 💻 **Code** | Small interactive web projects, animated interfaces, and browser graphics. |
-| ✎ **Art** | Manga-inspired drawings, black ink, and speed lines. |
-| ☕ **Emergency equipment** | Coffee. Standard issue. |
+## ❯ ls ~/
 
-## 02 / Project directory
+<p align="center">
+  <a href="https://vanilla-phu.github.io/"><img src="assets/tile-site.gif" width="256" alt="vanilla@abyss: my deep-sea terminal"></a>
+  <a href="https://vanilla-phu.github.io/#terminal"><img src="assets/tile-tty.gif" width="256" alt="~/tty: a real little shell"></a>
+  <a href="https://vanilla-phu.github.io/#ocean"><img src="assets/tile-ocean.gif" width="256" alt="~/ocean: surface to trench"></a>
+  <a href="https://vanilla-phu.github.io/#sky"><img src="assets/tile-sky.gif" width="256" alt="~/sky: moon, Neptune and stars"></a>
+  <a href="https://vanilla-phu.github.io/#gallery"><img src="assets/tile-gallery.gif" width="256" alt="~/gallery: drawings and moodboard"></a>
+  <a href="https://vanilla-phu.github.io/#mei"><img src="assets/tile-mei.gif" width="256" alt="~/mei: a black hole for Mei"></a>
+  <a href="https://vanilla-phu.github.io/#links"><img src="assets/tile-links.gif" width="256" alt="~/links: where to find me"></a>
+  <a href="https://vanilla-phu.github.io/#guestbook"><img src="assets/tile-guestbook.gif" width="256" alt="~/guestbook: message in a bottle"></a>
+</p>
 
-| Open a file | What’s inside |
-| :-- | :-- |
-| [**Vanilla**](https://vanilla-phu.github.io/) · [source](https://github.com/vanilla-phu/vanilla-phu.github.io) | My Vanilla-inspired personal site, with pastel scrapbook styling, a cat café, and 22 chapters. |
-| [**Mei’s Orbit**](https://vanilla-phu.github.io/#mei) | A tribute to a friend: a pale black hole with a spinning accretion disk and a camera you can orbit, zoom, and reset. |
-| [**Sticker Vault**](https://vanilla-phu.github.io/#stickers) | Four of my original drawings, including Lucy and Shark. |
-| [**Listening room**](https://vanilla-phu.github.io/#discs) · [**Café**](https://vanilla-phu.github.io/#cafe) | Browse listening notes or order an imaginary dessert. |
+<p align="center"><sub>12 dirs · 1 hidden · try <code>ls -a</code> in the tty</sub></p>
+
+## ❯ neofetch
+
+<p align="center"><img src="assets/terminal.gif" width="100%" alt="A terminal running whoami and neofetch next to a spinning dithered 3D moon"></p>
 
 <details>
-<summary><strong>Build notes / behind the terminal</strong></summary>
+<summary><b>▾ ~/whoami</b> <sub>about me</sub></summary>
 
-- **HTML, CSS, and JavaScript:** a static site with hash links so each screen is shareable. The site uses React, Vite, and CSS, with animated loading screens and a still alternative for reduced motion.
-- **WebGL2 and GLSL:** Mei’s Orbit renders in real time, with drag, touch, and keyboard controls, plus a still illustration for devices without WebGL2.
-- **GitHub Pages:** the live site is published through GitHub Actions from [`vanilla-phu.github.io`](https://github.com/vanilla-phu/vanilla-phu.github.io). [`audiodistorting-sys`](https://github.com/vanilla-phu/audiodistorting-sys) is the original project archive.
+<br>
+
+Hi, I’m **Vanilla**. I study medicine, write code at 3 a.m., rice my terminal until it’s prettier than it needs to be, and spend way too much time thinking about the deep ocean and the moon.
+
+| dir | contents |
+| :-- | :-- |
+| `~/med` | Anatomy is the current boss fight. Flashcards by day, code by night. |
+| `~/code` | Animated interfaces, WebGL, shaders, and shell scripts. |
+| `~/art` | Manga-inspired drawings, black ink and speed lines. Four of them live in the gallery, including Lucy’s *“Por la… CUCHA!”* |
+| `~/fuel` | Caffeine. Standard issue. |
 
 </details>
 
-## 03 / Field Notes
+<details>
+<summary><b>▾ ~/projects</b> <sub>what I’m building</sub></summary>
 
-- [**Creative projects**](https://vanilla-phu.github.io/#projects) — my project shelf and works in progress.
-- [**Website changelog**](https://github.com/vanilla-phu/vanilla-phu.github.io/commits/main/) — see what’s changed in the terminal.
-- **Contribution activity** — scroll down for GitHub’s calendar and activity history.
+<br>
 
-<p align="center"><sub>END OF TRANSMISSION · see you at the café ♡</sub></p>
+| repo | what’s inside |
+| :-- | :-- |
+| [**vanilla-phu.github.io**](https://github.com/vanilla-phu/vanilla-phu.github.io) | My [personal site](https://vanilla-phu.github.io/): a deep-sea terminal with a working shell, dithered low-poly 3D glyphs, a dive from the surface to the trench, the moon in its real phase, and a guestbook. |
+| [**Mei’s Orbit**](https://vanilla-phu.github.io/#mei) | A tribute to a friend: a pale black hole with a spinning accretion disk that you can orbit, zoom and reset. |
+| [**audiodistorting-sys**](https://github.com/vanilla-phu/audiodistorting-sys) | The original Audio Distorting System site, kept as an archive. |
+
+</details>
+
+<details>
+<summary><b>▾ ~/stack</b> <sub>behind the terminal</sub></summary>
+
+<br>
+
+```ini
+[site]
+framework = React 19 + Vite
+graphics  = hand-written WebGL2 · GLSL dither / bayer / glimmer shaders
+meshes    = generated with three.js at build time, never shipped
+fonts     = JetBrains Mono · Iosevka · IBM Plex Mono · Space Mono
+deploy    = GitHub Actions → GitHub Pages
+
+[care]
+reduced_motion = respected everywhere
+weak_devices   = auto "lite" fx mode
+phones         = yes
+```
+
+</details>
+
+<details>
+<summary><b>▾ ~/links</b> <sub>say hi</sub></summary>
+
+<br>
+
+| | handle |
+| :-- | :-- |
+| Discord | `vanilla.phu` |
+| TikTok | [@kusurium](https://www.tiktok.com/@kusurium) |
+| Instagram | [@kusurium](https://www.instagram.com/kusurium/) |
+| Janitor AI | `kusurium` |
+| Roblox | [avatar closet](https://www.roblox.com/users/9222110516/profile) |
+
+</details>
+
+<img src="assets/divider.gif" width="100%" alt="">
+
+<p align="center"><sub><code>vanilla@abyss ~ ❯ exit</code> · connection closed · see you in the deep ☾</sub></p>
