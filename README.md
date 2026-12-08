@@ -36,7 +36,7 @@ become a famous coder… or a famous doctor (whichever wins first)
 <p align="center"><img src="assets/terminal.gif" width="100%" alt="A terminal running whoami and neofetch next to a spinning dithered 3D moon"></p>
 
 <details>
-<summary><b>▾ ~/whoami</b> <sub>about me</sub></summary>
+<summary><b>~/whoami</b> <sub>about me</sub></summary>
 
 <br>
 
@@ -44,15 +44,15 @@ Hi, I’m **Vanilla**. I study medicine, write code at 3 a.m., rice my terminal 
 
 | dir | contents |
 | :-- | :-- |
-| `~/med` | Anatomy is the current boss fight. Flashcards by day, code by night. |
-| `~/code` | Animated interfaces, WebGL, shaders, and shell scripts. |
-| `~/art` | Manga-inspired drawings, black ink and speed lines. Four of them live in the gallery, including Lucy’s *“Por la… CUCHA!”* |
-| `~/fuel` | Caffeine. Standard issue. |
+| <b>~/med</b> | Anatomy is the current boss fight. Flashcards by day, code by night. |
+| <b>~/code</b> | Animated interfaces, WebGL, shaders, and shell scripts. |
+| <b>~/art</b> | Manga-inspired drawings, black ink and speed lines. Four of them live in the gallery, including Lucy’s *“Por la… CUCHA!”* |
+| <b>~/fuel</b> | Caffeine. Standard issue. |
 
 </details>
 
 <details>
-<summary><b>▾ ~/projects</b> <sub>what I’m building</sub></summary>
+<summary><b>~/projects</b> <sub>what I’m building</sub></summary>
 
 <br>
 
@@ -65,7 +65,7 @@ Hi, I’m **Vanilla**. I study medicine, write code at 3 a.m., rice my terminal 
 </details>
 
 <details>
-<summary><b>▾ ~/stack</b> <sub>behind the terminal</sub></summary>
+<summary><b>~/stack</b> <sub>behind the terminal</sub></summary>
 
 <br>
 
@@ -86,7 +86,7 @@ phones         = yes
 </details>
 
 <details>
-<summary><b>▾ ~/links</b> <sub>say hi</sub></summary>
+<summary><b>~/links</b> <sub>say hi</sub></summary>
 
 <br>
 
